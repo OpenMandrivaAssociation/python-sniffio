@@ -1,10 +1,10 @@
 Summary:	Sniff out which async library your code is running under
 Name:		python-sniffio
 Version:	1.3.1
-Release:	3
+Release:	4
 License:	MIT or Apache
 Group:		Development/Python
-Url:		https://github.com/python-trio/sniffio/sniffio
+Url:		https://pypi.org/project/sniffio
 Source:		https://files.pythonhosted.org/packages/source/s/sniffio/sniffio-%{version}.tar.gz
 
 BuildRequires:	pkgconfig(python)
